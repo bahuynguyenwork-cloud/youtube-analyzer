@@ -328,6 +328,22 @@ NICHE_PROFILES = {
             "line 對話", "聊天記錄", "historias de chat", "conversaciones de whatsapp", "محادثات واتساب", "قصص شات"
         ]
     },
+    "hoa_stories": {
+        "name_vi": "🏘️ HOA Stories (Trả Thù Ban Quản Lý & Hàng Xóm)",
+        "upload_1_start": 11.5,
+        "upload_1_end": 13.0,
+        "upload_1_label": "Khung chính: Nghỉ trưa nghe truyện trả thù HOA",
+        "upload_2_start": 19.5,
+        "upload_2_end": 21.5,
+        "upload_2_label": "Khung phụ: Tối thư giãn nghe Audio Story HOA dài tập",
+        "best_weekdays": ["Thứ 4", "Thứ 5", "Thứ 6", "Thứ 7", "Chủ Nhật"],
+        "behavior_insight": "Khán giả HOA Stories (đặc biệt tại Mỹ độ tuổi 25-65+) thường nghe dạng truyện audio dài khi lái xe, làm việc nhà hoặc thư giãn buổi tối để tận hưởng cảm giác phản đòn hả hê.",
+        "keywords": [
+            "hoa stories", "hoa story", "hoa revenge", "fuckhoa", "r/fuckhoa", "hoa president", "hoa karen", "hoa nightmare", "hoa fines", "hoa board", "homeowners association", "entitled hoa", "hoa tried to", "hoa demanded", "malicious compliance hoa", "neighbor revenge", "entitled neighbor",
+            "trả thù ban quản lý", "ban quản lý hoa", "hàng xóm khó tính", "truyện hoa",
+            "진상 이웃", "이웃 참교육", "아파트 관리사무소", "ご近所トラブル", "町内会"
+        ]
+    },
     "drama_expose": {
         "name_vi": "🎭 Drama & Bóc Phốt (Exposé)",
         "upload_1_start": 11.5,

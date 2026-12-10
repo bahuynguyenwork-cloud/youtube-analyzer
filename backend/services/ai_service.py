@@ -19,6 +19,7 @@ VALID_NICHES = {
     "mother_inlaw_drama": "🧑‍🤝‍🧑 Mẹ Chồng Nàng Dâu / Mẹ Vợ Con Rể (Drama mẹ chồng, Xung đột nàng dâu mẹ chồng, Gia đình xung đột)",
     "reddit_stories": "📱 Truyện Reddit & Tâm Sự (Reddit confessions, Storytime, Tâm sự đời thực)",
     "line_chat_stories": "💚 LINE & Tin Nhắn Trò Chuyện (Chat Drama, LINEスカッと, KakaoTalk 카톡썰, 톡썰, Texting Stories, Hội thoại tin nhắn)",
+    "hoa_stories": "🏘️ HOA Stories (Homeowners Association Revenge, r/fuckHOA, Trả thù chủ tịch HOA / ban quản lý khu dân cư / hàng xóm Karen lạm quyền)",
     "drama_expose": "🎭 Drama & Bóc Phốt (Exposé, Scandal người nổi tiếng, Vạch trần)",
     "true_crime": "🕵️ Vụ Án Có Thật & Bí Ẩn (Hồ sơ tội phạm, Trinh thám, Phá án, Bí ẩn chưa lời giải)",
     "horror_stories": "👻 Kinh Dị & Truyện Đêm Muộn (Truyện ma, Tâm linh kỳ bí, Quái đàm)",

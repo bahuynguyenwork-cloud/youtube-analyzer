@@ -66,6 +66,13 @@ NICHE_SEARCH_TEMPLATES = {
         "vi": ['truyện tin nhắn trò chuyện drama', 'tin nhắn line bóc phốt ngoại tình', 'đọc tin nhắn hội thoại drama', 'chat story việt nam'],
         "en": ['texting story drama full', 'text message stories cheating', 'imessage chat drama stories', 'line chat story narrated']
     },
+    "hoa_stories": {
+        "ko": ['진상 이웃 참교육 썰', '아파트 갑질 사이다 사연', '미국 HOA 참교육 썰'],
+        "ja": ['ご近所トラブル スカッと 朗読', '町内会 復讐 スカッとする話', '隣人 トラブル ざまぁ'],
+        "es": ['historias de venganza vecinos HOA', 'vecinos molestos venganza reddit', 'historias de reddit vecinos'],
+        "vi": ['hoa stories vietsub', 'trả thù hàng xóm khó tính reddit', 'truyện reddit trả thù ban quản lý'],
+        "en": ['hoa revenge stories', 'hoa nightmare stories reddit', 'fuckhoa revenge stories podcast', 'entitled hoa president revenge']
+    },
     "drama_expose": {
         "ko": ['사건사고 이슈 폭로', '연예 이슈 정리', '논란 이슈 총정리'],
         "ja": ['炎上 事件 暴露 まとめ', '芸能界 闇 暴露'],
@@ -191,6 +198,7 @@ for _niche, _ar_queries in {
     "mother_inlaw_drama": ["قصص حماة وكنة صعبة", "مشاكل زوجية مع العائلة قصص واقعية", "دراما عائلية حماة وزوجة ابنها"],
     "reddit_stories": ["قصص واقعية من حياتي", "حكايات حقيقية مؤلمة", "تجارب شخصية مؤثرة"],
     "line_chat_stories": ["قصص محادثات واتساب حقيقية", "محادثات نصية دراما وخيانة", "قصص شات ورسائل واقعية"],
+    "hoa_stories": ["قصص انتقام من الجيران حقيقية", "قصص الجيران المزعجين والانتقام", "قصص جمعية الملاك والانتقام"],
     "horror_stories": ["قصص رعب حقيقية", "قصص مرعبة واقعية ليلية", "قصص جن وأرواح حقيقية"],
     "true_crime": ["جرائم حقيقية وثائقي", "قضايا جنائية حقيقية مثيرة", "أسرار وجرائم غامضة"],
     "philosophy": ["حكمة وعبر من الحياة", "دروس الحياة والحكمة العربية", "تأملات وفلسفة الحياة"],
@@ -289,6 +297,10 @@ def detect_channel_language(text: str, target_geo: Optional[str] = None, channel
 
 
 QUERY_NICHE_RULES = [
+    ('hoa_stories', [
+        r'\bhoa\b', r'fuckhoa', r'homeowners\s+association', r'hoa\s*stor', r'hoa\s*revenge', r'hoa\s*karen', r'hoa\s*president',
+        r'entitled\s+neighbor', r'neighbor\s+revenge', r'ban quản lý hoa', r'hàng xóm khó tính', r'진상\s*이웃', r'ご近所トラブル', r'町内会'
+    ]),
     ('line_chat_stories', [
         r'\bline\b.*(スカッと|修羅場|復讐|浮気|物語|話|ざまぁ|chat|story|drama|trò chuyện|tin nhắn|對話)',
         r'ライン\s*(スカッと|修羅場|ドラマ|話|物語)',
@@ -396,7 +408,7 @@ QUERY_NICHE_RULES = [
 
 STORY_DRAMA_NICHES = {
     'infidelity_revenge', 'father_inlaw_drama', 'mother_inlaw_drama',
-    'reddit_stories', 'line_chat_stories', 'spicy_18_drama', 'drama_expose'
+    'reddit_stories', 'line_chat_stories', 'hoa_stories', 'spicy_18_drama', 'drama_expose'
 }
 
 CONFLICTING_NICHES = {
@@ -405,6 +417,7 @@ CONFLICTING_NICHES = {
     'mother_inlaw_drama': {'buddhism', 'christianity_bible', 'gaming', 'tech_ai', 'history_geopolitics', 'astrology_horoscope', 'learn_english', 'space_science'},
     'reddit_stories': {'buddhism', 'christianity_bible', 'gaming', 'tech_ai', 'history_geopolitics', 'space_science'},
     'line_chat_stories': {'buddhism', 'christianity_bible', 'gaming', 'tech_ai', 'history_geopolitics', 'astrology_horoscope', 'learn_english', 'space_science'},
+    'hoa_stories': {'buddhism', 'christianity_bible', 'gaming', 'tech_ai', 'history_geopolitics', 'astrology_horoscope', 'learn_english', 'space_science'},
     'christianity_bible': {'gaming', 'infidelity_revenge', 'spicy_18_drama', 'horror_stories', 'tech_ai', 'buddhism', 'astrology_horoscope'},
     'buddhism': {'gaming', 'infidelity_revenge', 'spicy_18_drama', 'horror_stories', 'tech_ai', 'christianity_bible', 'astrology_horoscope'},
     'astrology_horoscope': {'gaming', 'christianity_bible', 'tech_ai', 'learn_english'},
