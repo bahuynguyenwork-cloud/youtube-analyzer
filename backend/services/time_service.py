@@ -344,6 +344,21 @@ NICHE_PROFILES = {
             "진상 이웃", "이웃 참교육", "아파트 관리사무소", "ご近所トラブル", "町内会"
         ]
     },
+    "hfy_stories": {
+        "name_vi": "🚀 HFY Stories (Sci-Fi Loài Người & Ngoài Hành Tinh)",
+        "upload_1_start": 18.5,
+        "upload_1_end": 20.5,
+        "upload_1_label": "Khung chính: Đầu tối nghe Sci-Fi Audiobook",
+        "upload_2_start": 21.5,
+        "upload_2_end": 23.5,
+        "upload_2_label": "Khung phụ: Đêm muộn nghe truyện HFY dài tập trước khi ngủ",
+        "best_weekdays": ["Thứ 5", "Thứ 6", "Thứ 7", "Chủ Nhật"],
+        "behavior_insight": "Khán giả HFY (chủ yếu tại Mỹ/Anh/Úc/Canada yêu thích Sci-Fi & Audiobook) thường nghe truyện dài 30 phút - 3 tiếng khi lái xe, chơi game hoặc trước khi đi ngủ.",
+        "keywords": [
+            "hfy", "hfy stories", "hfy story", "r/hfy", "humanity fuck yeah", "humans are space orcs", "deathworlder", "deathworlders", "galactic federation", "galactic council", "alien empire", "hfy audiobook", "sci-fi story", "scifi story", "scifi stories", "reddit sci-fi", "reddit scifi", "humanity scifi", "aliens underestimated humans",
+            "truyện hfy", "khoa học viễn tưởng loài người", "sf 朗読", "우주 sf 썰"
+        ]
+    },
     "drama_expose": {
         "name_vi": "🎭 Drama & Bóc Phốt (Exposé)",
         "upload_1_start": 11.5,

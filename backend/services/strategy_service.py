@@ -52,6 +52,7 @@ NICHE_RPM_MULTIPLIERS = {
     "reddit_stories": 1.10,
     "line_chat_stories": 1.15,
     "hoa_stories": 1.30,
+    "hfy_stories": 1.25,
     "astrology_horoscope": 1.15,
     "horoscope": 1.15,
     "astrology": 1.15,

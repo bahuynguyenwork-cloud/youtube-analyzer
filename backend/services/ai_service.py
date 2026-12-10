@@ -20,6 +20,7 @@ VALID_NICHES = {
     "reddit_stories": "📱 Truyện Reddit & Tâm Sự (Reddit confessions, Storytime, Tâm sự đời thực)",
     "line_chat_stories": "💚 LINE & Tin Nhắn Trò Chuyện (Chat Drama, LINEスカッと, KakaoTalk 카톡썰, 톡썰, Texting Stories, Hội thoại tin nhắn)",
     "hoa_stories": "🏘️ HOA Stories (Homeowners Association Revenge, r/fuckHOA, Trả thù chủ tịch HOA / ban quản lý khu dân cư / hàng xóm Karen lạm quyền)",
+    "hfy_stories": "🚀 HFY Stories (Humanity Fuck Yeah, r/HFY, Sci-Fi Storytelling, Humans are Space Orcs, Deathworlders, Galactic Federation, Loài người bá đạo ngoài vũ trụ)",
     "drama_expose": "🎭 Drama & Bóc Phốt (Exposé, Scandal người nổi tiếng, Vạch trần)",
     "true_crime": "🕵️ Vụ Án Có Thật & Bí Ẩn (Hồ sơ tội phạm, Trinh thám, Phá án, Bí ẩn chưa lời giải)",
     "horror_stories": "👻 Kinh Dị & Truyện Đêm Muộn (Truyện ma, Tâm linh kỳ bí, Quái đàm)",

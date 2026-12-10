@@ -73,6 +73,13 @@ NICHE_SEARCH_TEMPLATES = {
         "vi": ['hoa stories vietsub', 'trả thù hàng xóm khó tính reddit', 'truyện reddit trả thù ban quản lý'],
         "en": ['hoa revenge stories', 'hoa nightmare stories reddit', 'fuckhoa revenge stories podcast', 'entitled hoa president revenge']
     },
+    "hfy_stories": {
+        "ko": ['인류 최강 우주 SF 썰', 'HFY SF 오디오북', '외계인 인류 최강 이야기'],
+        "ja": ['HFY SF 朗読', '人類最強 宇宙 SF ストーリー', 'SF オーディオドラマ 宇宙'],
+        "es": ['historias HFY espanol', 'ciencia ficcion HFY relatos', 'humanos en el espacio historias'],
+        "vi": ['truyện HFY vietsub', 'khoa học viễn tưởng loài người ngoài hành tinh', 'HFY stories tiếng việt'],
+        "en": ['hfy stories', 'hfy sci fi stories narrated', 'humans are space orcs hfy', 'reddit hfy audiobook']
+    },
     "drama_expose": {
         "ko": ['사건사고 이슈 폭로', '연예 이슈 정리', '논란 이슈 총정리'],
         "ja": ['炎上 事件 暴露 まとめ', '芸能界 闇 暴露'],
@@ -199,6 +206,7 @@ for _niche, _ar_queries in {
     "reddit_stories": ["قصص واقعية من حياتي", "حكايات حقيقية مؤلمة", "تجارب شخصية مؤثرة"],
     "line_chat_stories": ["قصص محادثات واتساب حقيقية", "محادثات نصية دراما وخيانة", "قصص شات ورسائل واقعية"],
     "hoa_stories": ["قصص انتقام من الجيران حقيقية", "قصص الجيران المزعجين والانتقام", "قصص جمعية الملاك والانتقام"],
+    "hfy_stories": ["قصص خيال علمي الفضاء والبشر", "قصص HFY مترجمة خيال علمي", "حرب البشر والفضائيين قصة"],
     "horror_stories": ["قصص رعب حقيقية", "قصص مرعبة واقعية ليلية", "قصص جن وأرواح حقيقية"],
     "true_crime": ["جرائم حقيقية وثائقي", "قضايا جنائية حقيقية مثيرة", "أسرار وجرائم غامضة"],
     "philosophy": ["حكمة وعبر من الحياة", "دروس الحياة والحكمة العربية", "تأملات وفلسفة الحياة"],
@@ -297,6 +305,10 @@ def detect_channel_language(text: str, target_geo: Optional[str] = None, channel
 
 
 QUERY_NICHE_RULES = [
+    ('hfy_stories', [
+        r'\bhfy\b', r'r/hfy', r'humanity\s+fuck\s+yeah', r'space\s+orcs', r'deathworlder', r'galactic\s+federation',
+        r'hfy\s*stor', r'hfy\s*sci', r'truyện\s*hfy', r'인류\s*최강', r'人類最強\s*sf'
+    ]),
     ('hoa_stories', [
         r'\bhoa\b', r'fuckhoa', r'homeowners\s+association', r'hoa\s*stor', r'hoa\s*revenge', r'hoa\s*karen', r'hoa\s*president',
         r'entitled\s+neighbor', r'neighbor\s+revenge', r'ban quản lý hoa', r'hàng xóm khó tính', r'진상\s*이웃', r'ご近所トラブル', r'町内会'
@@ -418,6 +430,7 @@ CONFLICTING_NICHES = {
     'reddit_stories': {'buddhism', 'christianity_bible', 'gaming', 'tech_ai', 'history_geopolitics', 'space_science'},
     'line_chat_stories': {'buddhism', 'christianity_bible', 'gaming', 'tech_ai', 'history_geopolitics', 'astrology_horoscope', 'learn_english', 'space_science'},
     'hoa_stories': {'buddhism', 'christianity_bible', 'gaming', 'tech_ai', 'history_geopolitics', 'astrology_horoscope', 'learn_english', 'space_science'},
+    'hfy_stories': {'buddhism', 'christianity_bible', 'infidelity_revenge', 'father_inlaw_drama', 'mother_inlaw_drama', 'astrology_horoscope', 'learn_english', 'finance_money'},
     'christianity_bible': {'gaming', 'infidelity_revenge', 'spicy_18_drama', 'horror_stories', 'tech_ai', 'buddhism', 'astrology_horoscope'},
     'buddhism': {'gaming', 'infidelity_revenge', 'spicy_18_drama', 'horror_stories', 'tech_ai', 'christianity_bible', 'astrology_horoscope'},
     'astrology_horoscope': {'gaming', 'christianity_bible', 'tech_ai', 'learn_english'},
