@@ -59,6 +59,13 @@ NICHE_SEARCH_TEMPLATES = {
         "vi": ['truyện reddit vietsub radio', 'tâm sự reddit kể chuyện audio', 'drama reddit có thật podcast'],
         "en": ['reddit stories podcast full', 'aita revenge drama narrated', 'best reddit confessions audio']
     },
+    "line_chat_stories": {
+        "ko": ['카톡 썰 사이다 모음', '카톡 사연 톡썰 드라마', '문자 썰 참교육 모음', '썰극장 카톡 대화'],
+        "ja": ['LINE スカッと 話', 'LINE 修羅場 復讐', 'ライン ドラマ スカッとする話', 'LINE 浮気 ざまぁ'],
+        "es": ['historias de chat whatsapp drama', 'conversaciones de texto infidelidad', 'chat stories espanol drama'],
+        "vi": ['truyện tin nhắn trò chuyện drama', 'tin nhắn line bóc phốt ngoại tình', 'đọc tin nhắn hội thoại drama', 'chat story việt nam'],
+        "en": ['texting story drama full', 'text message stories cheating', 'imessage chat drama stories', 'line chat story narrated']
+    },
     "drama_expose": {
         "ko": ['사건사고 이슈 폭로', '연예 이슈 정리', '논란 이슈 총정리'],
         "ja": ['炎上 事件 暴露 まとめ', '芸能界 闇 暴露'],
@@ -183,6 +190,7 @@ for _niche, _ar_queries in {
     "father_inlaw_drama": ["مشاكل الحماة والكنة قصص", "قصص عائلية صعبة حماة عروس", "دراما أسرية الحماة والزوج"],
     "mother_inlaw_drama": ["قصص حماة وكنة صعبة", "مشاكل زوجية مع العائلة قصص واقعية", "دراما عائلية حماة وزوجة ابنها"],
     "reddit_stories": ["قصص واقعية من حياتي", "حكايات حقيقية مؤلمة", "تجارب شخصية مؤثرة"],
+    "line_chat_stories": ["قصص محادثات واتساب حقيقية", "محادثات نصية دراما وخيانة", "قصص شات ورسائل واقعية"],
     "horror_stories": ["قصص رعب حقيقية", "قصص مرعبة واقعية ليلية", "قصص جن وأرواح حقيقية"],
     "true_crime": ["جرائم حقيقية وثائقي", "قضايا جنائية حقيقية مثيرة", "أسرار وجرائم غامضة"],
     "philosophy": ["حكمة وعبر من الحياة", "دروس الحياة والحكمة العربية", "تأملات وفلسفة الحياة"],
@@ -281,6 +289,13 @@ def detect_channel_language(text: str, target_geo: Optional[str] = None, channel
 
 
 QUERY_NICHE_RULES = [
+    ('line_chat_stories', [
+        r'\bline\b.*(スカッと|修羅場|復讐|浮気|物語|話|ざまぁ|chat|story|drama|trò chuyện|tin nhắn|對話)',
+        r'ライン\s*(スカッと|修羅場|ドラマ|話|物語)',
+        r'카톡\s*(썰|사이다|사연|대화|드라마|불륜|참교육)', r'카카오톡\s*썰', r'문자\s*썰', r'채팅\s*썰', r'썰극장', r'톡썰',
+        r'tin nhắn', r'trò chuyện', r'chat\s*story', r'chat\s*stories', r'chat\s*drama', r'texting\s*stor', r'text\s*message\s*drama', r'imessage\s*drama',
+        r'historias de chat', r'conversaciones de whatsapp', r'محادثات واتساب', r'قصص شات', r'line\s*trò chuyện', r'chủ đề line'
+    ]),
     ('infidelity_revenge', [
         r'사이다\s*썰', r'사이다사연', r'바람', r'불륜', r'외도', r'참교육', r'상간', r'맞바람', r'톡썰', r'이혼', r'배신', r'복수',
         r'ngoại tình', r'bắt gian', r'đánh ghen', r'tiểu tam', r'trả thù', r'người thứ 3', r'con giáp thứ 13', r'phản bội', r'ly hôn',
@@ -381,7 +396,7 @@ QUERY_NICHE_RULES = [
 
 STORY_DRAMA_NICHES = {
     'infidelity_revenge', 'father_inlaw_drama', 'mother_inlaw_drama',
-    'reddit_stories', 'spicy_18_drama', 'drama_expose'
+    'reddit_stories', 'line_chat_stories', 'spicy_18_drama', 'drama_expose'
 }
 
 CONFLICTING_NICHES = {
@@ -389,6 +404,7 @@ CONFLICTING_NICHES = {
     'father_inlaw_drama': {'buddhism', 'christianity_bible', 'gaming', 'tech_ai', 'history_geopolitics', 'astrology_horoscope', 'learn_english', 'space_science'},
     'mother_inlaw_drama': {'buddhism', 'christianity_bible', 'gaming', 'tech_ai', 'history_geopolitics', 'astrology_horoscope', 'learn_english', 'space_science'},
     'reddit_stories': {'buddhism', 'christianity_bible', 'gaming', 'tech_ai', 'history_geopolitics', 'space_science'},
+    'line_chat_stories': {'buddhism', 'christianity_bible', 'gaming', 'tech_ai', 'history_geopolitics', 'astrology_horoscope', 'learn_english', 'space_science'},
     'christianity_bible': {'gaming', 'infidelity_revenge', 'spicy_18_drama', 'horror_stories', 'tech_ai', 'buddhism', 'astrology_horoscope'},
     'buddhism': {'gaming', 'infidelity_revenge', 'spicy_18_drama', 'horror_stories', 'tech_ai', 'christianity_bible', 'astrology_horoscope'},
     'astrology_horoscope': {'gaming', 'christianity_bible', 'tech_ai', 'learn_english'},

@@ -18,6 +18,7 @@ VALID_NICHES = {
     "father_inlaw_drama": "⚡ Bố Chồng Nàng Dâu (Mâu thuẫn gia đình, Gia đình cay đắng, Xung đột thế hệ)",
     "mother_inlaw_drama": "🧑‍🤝‍🧑 Mẹ Chồng Nàng Dâu / Mẹ Vợ Con Rể (Drama mẹ chồng, Xung đột nàng dâu mẹ chồng, Gia đình xung đột)",
     "reddit_stories": "📱 Truyện Reddit & Tâm Sự (Reddit confessions, Storytime, Tâm sự đời thực)",
+    "line_chat_stories": "💚 LINE & Tin Nhắn Trò Chuyện (Chat Drama, LINEスカッと, KakaoTalk 카톡썰, 톡썰, Texting Stories, Hội thoại tin nhắn)",
     "drama_expose": "🎭 Drama & Bóc Phốt (Exposé, Scandal người nổi tiếng, Vạch trần)",
     "true_crime": "🕵️ Vụ Án Có Thật & Bí Ẩn (Hồ sơ tội phạm, Trinh thám, Phá án, Bí ẩn chưa lời giải)",
     "horror_stories": "👻 Kinh Dị & Truyện Đêm Muộn (Truyện ma, Tâm linh kỳ bí, Quái đàm)",

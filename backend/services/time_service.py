@@ -310,6 +310,24 @@ NICHE_PROFILES = {
             "레딧 썰", "레딧 사연", "레딧", "스레 썰", "2ch", "スレ"
         ]
     },
+    "line_chat_stories": {
+        "name_vi": "💚 LINE & Tin Nhắn Trò Chuyện (Chat Drama)",
+        "upload_1_start": 11.5,
+        "upload_1_end": 13.0,
+        "upload_1_label": "Khung chính: Nghỉ trưa lướt xem hội thoại tin nhắn",
+        "upload_2_start": 19.5,
+        "upload_2_end": 21.5,
+        "upload_2_label": "Khung phụ: Tối thư giãn xem drama chat LINE / KakaoTalk",
+        "best_weekdays": ["Thứ 4", "Thứ 5", "Thứ 6", "Thứ 7", "Chủ Nhật"],
+        "behavior_insight": "Khán giả cực kỳ thích xem video dạng bong bóng tin nhắn LINE / KakaoTalk / trò chuyện đối thoại gay cấn vào giờ nghỉ trưa và tối trước khi ngủ.",
+        "keywords": [
+            "tin nhắn trò chuyện", "truyện tin nhắn", "chat drama", "tin nhắn line", "hội thoại tin nhắn", "trò chuyện tin nhắn", "đọc tin nhắn",
+            "line chat", "texting story", "texting stories", "text message drama", "chat story", "chat stories", "imessage drama", "whatsapp drama",
+            "【line】", "[line]", "lineスカッと", "line スカッと", "ライン スカッと", "line 修羅場", "ライン 修羅場", "line 浮気", "line 復讐", "line 物語", "ライン ドラマ", "line ざまぁ", "ライン 話", "ライン", "lineドラマ", "line話",
+            "카톡", "카카오톡", "카톡 썰", "카톡 사이다", "카톡 사연", "문자 썰", "톡썰", "썰극장", "카톡 대화", "카톡 드라마", "채팅 썰", "카톡 참교육", "카톡 불륜", "카카오톡 썰",
+            "line 對話", "聊天記錄", "historias de chat", "conversaciones de whatsapp", "محادثات واتساب", "قصص شات"
+        ]
+    },
     "drama_expose": {
         "name_vi": "🎭 Drama & Bóc Phốt (Exposé)",
         "upload_1_start": 11.5,
